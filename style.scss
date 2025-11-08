@@ -1,0 +1,15 @@
+$maincolor: rgb(119, 134, 234);
+$secondcolor: rgb(246, 246, 246);
+$font-stack: "Times New Roman", Times, serif;
+
+nav
+{
+    background-color: $maincolor;
+    ul
+    {
+        li a{
+            font-family:$font-stack;
+            color:$secondcolor;
+        }
+    }
+}
